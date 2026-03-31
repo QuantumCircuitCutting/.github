@@ -16,6 +16,7 @@
 | [qcc-circuit-cutter](https://github.com/QuantumCircuitCutting/qcc-circuit-cutter) | 回路分割・結果再構築 |
 | [qcc-cut-locator](https://github.com/QuantumCircuitCutting/qcc-cut-locator) | カット位置の自動探索 |
 | [qcc-device-recommender](https://github.com/QuantumCircuitCutting/qcc-device-recommender) | デバイス推薦 |
+| [qcc-circuit-transformer](https://github.com/QuantumCircuitCutting/qcc-circuit-transformer) | Transformerモデルによる回路変換・最適化 |
 | [qcc-treewidth-gate-cut](https://github.com/QuantumCircuitCutting/qcc-treewidth-gate-cut) | Treewidthベースのゲートカット最適化 |
 | [qcc-annealing-transpiler](https://github.com/QuantumCircuitCutting/qcc-annealing-transpiler) | AnnealingベースのSWAP最適化 |
 | [qcc-classical](https://github.com/QuantumCircuitCutting/qcc-classical) | 古典シミュレータによる分割・再構築 |
